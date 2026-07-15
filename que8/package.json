@@ -1,0 +1,17 @@
+{
+  "name": "que8",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "server": "node server.js",
+    "test": "node test.js",
+    "start": "node server.js",
+    "hello": "echo Hello User!",
+    "clean": "echo Cleaning project..."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
